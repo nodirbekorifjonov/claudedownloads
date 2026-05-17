@@ -2,4 +2,4 @@ aiogram==3.13.0
 yt-dlp==2024.11.18
 instaloader==4.13
 python-dotenv==1.0.1
-aiofiles==24.1.0
+aiofiles==23.2.1
