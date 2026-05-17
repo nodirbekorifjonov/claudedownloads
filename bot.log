@@ -1,0 +1,522 @@
+2026-05-17 23:07:36 | INFO     | __main__ — =======================================================
+2026-05-17 23:07:36 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:07:36 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:07:36 | INFO     | __main__ — =======================================================
+2026-05-17 23:07:36 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:07:36 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:08:05 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/4c36f26e.mp4 (6.2 MB)
+2026-05-17 23:08:10 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/4c36f26e.mp4
+2026-05-17 23:10:44 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/51fa861d.mp4 (8.0 MB)
+2026-05-17 23:10:48 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/51fa861d.mp4
+2026-05-17 23:11:06 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/df53ed50.mp4 (3.0 MB)
+2026-05-17 23:11:08 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/df53ed50.mp4
+2026-05-17 23:11:25 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/f1efc7ac.mp3 (3.3 MB)
+2026-05-17 23:11:27 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/f1efc7ac.mp3
+2026-05-17 23:12:50 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-17 23:12:50 | INFO     | __main__ — Bot to'xtatildi.
+2026-05-17 23:17:14 | INFO     | __main__ — =======================================================
+2026-05-17 23:17:14 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:17:14 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:17:14 | INFO     | __main__ — =======================================================
+2026-05-17 23:17:15 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:17:15 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:17:42 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/3fdf05ea.mp4 (6.2 MB)
+2026-05-17 23:17:46 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/3fdf05ea.mp4
+2026-05-17 23:18:05 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/music_NuzhwSCtDxY.mp3
+2026-05-17 23:19:45 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-17 23:19:45 | INFO     | __main__ — Bot to'xtatildi.
+2026-05-17 23:40:07 | INFO     | __main__ — =======================================================
+2026-05-17 23:40:07 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:40:07 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:40:07 | INFO     | __main__ — =======================================================
+2026-05-17 23:40:08 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:40:08 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:40:28 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/f6cd3cbc.mp4 (6.2 MB)
+2026-05-17 23:40:32 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/f6cd3cbc.mp4
+2026-05-17 23:40:34 | ERROR    | downloader — shazamio package is not installed
+2026-05-17 23:45:14 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-17 23:45:15 | INFO     | __main__ — Bot to'xtatildi.
+2026-05-17 23:45:33 | INFO     | __main__ — =======================================================
+2026-05-17 23:45:33 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:45:33 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:45:33 | INFO     | __main__ — =======================================================
+2026-05-17 23:45:34 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:45:34 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:45:52 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/3b15a840.mp4 (6.2 MB)
+2026-05-17 23:45:56 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/3b15a840.mp4
+2026-05-17 23:45:59 | ERROR    | aiogram.event — Cause exception while process update id=793733944 by bot id=8974235722
+ModuleNotFoundError: No module named 'pyaudioop'
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/utils.py", line 14, in <module>
+    import audioop
+ModuleNotFoundError: No module named 'audioop'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/handlers.py", line 299, in callback_find_music
+    music_info = await find_music_in_video(url)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/downloader.py", line 168, in find_music_in_video
+    from shazamio import Shazam
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/shazamio/__init__.py", line 2, in <module>
+    from .api import Shazam
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/shazamio/api.py", line 8, in <module>
+    from pydub import AudioSegment
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/__init__.py", line 1, in <module>
+    from .audio_segment import AudioSegment
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/audio_segment.py", line 11, in <module>
+    from .utils import mediainfo_json, fsdecode
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/utils.py", line 16, in <module>
+    import pyaudioop as audioop
+ModuleNotFoundError: No module named 'pyaudioop'
+2026-05-17 23:47:04 | INFO     | __main__ — =======================================================
+2026-05-17 23:47:04 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:47:04 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:47:04 | INFO     | __main__ — =======================================================
+2026-05-17 23:47:05 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:47:05 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:47:05 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:05 | WARNING  | aiogram.dispatcher — Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8974235722)
+2026-05-17 23:47:10 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:10 | WARNING  | aiogram.dispatcher — Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8974235722)
+2026-05-17 23:47:11 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:11 | WARNING  | aiogram.dispatcher — Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8974235722)
+2026-05-17 23:47:15 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:15 | WARNING  | aiogram.dispatcher — Sleep for 1.298103 seconds and try again... (tryings = 1, bot id = 8974235722)
+2026-05-17 23:47:17 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:17 | WARNING  | aiogram.dispatcher — Sleep for 1.453526 seconds and try again... (tryings = 1, bot id = 8974235722)
+2026-05-17 23:47:21 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:21 | WARNING  | aiogram.dispatcher — Sleep for 1.754909 seconds and try again... (tryings = 2, bot id = 8974235722)
+2026-05-17 23:47:23 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:23 | WARNING  | aiogram.dispatcher — Sleep for 1.855301 seconds and try again... (tryings = 2, bot id = 8974235722)
+2026-05-17 23:47:28 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:28 | WARNING  | aiogram.dispatcher — Sleep for 2.212126 seconds and try again... (tryings = 3, bot id = 8974235722)
+2026-05-17 23:47:30 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:30 | WARNING  | aiogram.dispatcher — Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8974235722)
+2026-05-17 23:47:35 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:35 | WARNING  | aiogram.dispatcher — Sleep for 2.751080 seconds and try again... (tryings = 4, bot id = 8974235722)
+2026-05-17 23:47:35 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/f48f1079.mp4 (6.2 MB)
+2026-05-17 23:47:38 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:38 | WARNING  | aiogram.dispatcher — Sleep for 1.254269 seconds and try again... (tryings = 1, bot id = 8974235722)
+2026-05-17 23:47:39 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/f48f1079.mp4
+2026-05-17 23:47:42 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:42 | WARNING  | aiogram.dispatcher — Sleep for 3.638320 seconds and try again... (tryings = 5, bot id = 8974235722)
+2026-05-17 23:47:43 | ERROR    | aiogram.event — Cause exception while process update id=793733947 by bot id=8974235722
+ModuleNotFoundError: No module named 'pyaudioop'
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/utils.py", line 14, in <module>
+    import audioop
+ModuleNotFoundError: No module named 'audioop'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/handlers.py", line 299, in callback_find_music
+    music_info = await find_music_in_video(url)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/downloader.py", line 168, in find_music_in_video
+    from shazamio import Shazam
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/shazamio/__init__.py", line 2, in <module>
+    from .api import Shazam
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/shazamio/api.py", line 8, in <module>
+    from pydub import AudioSegment
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/__init__.py", line 1, in <module>
+    from .audio_segment import AudioSegment
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/audio_segment.py", line 11, in <module>
+    from .utils import mediainfo_json, fsdecode
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/utils.py", line 16, in <module>
+    import pyaudioop as audioop
+ModuleNotFoundError: No module named 'pyaudioop'
+2026-05-17 23:47:46 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:46 | WARNING  | aiogram.dispatcher — Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8974235722)
+2026-05-17 23:47:50 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:50 | WARNING  | aiogram.dispatcher — Sleep for 4.863616 seconds and try again... (tryings = 6, bot id = 8974235722)
+2026-05-17 23:47:55 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:47:55 | WARNING  | aiogram.dispatcher — Sleep for 1.238784 seconds and try again... (tryings = 1, bot id = 8974235722)
+2026-05-17 23:48:00 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:00 | WARNING  | aiogram.dispatcher — Sleep for 4.694328 seconds and try again... (tryings = 7, bot id = 8974235722)
+2026-05-17 23:48:04 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:04 | WARNING  | aiogram.dispatcher — Sleep for 1.727014 seconds and try again... (tryings = 2, bot id = 8974235722)
+2026-05-17 23:48:09 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:09 | WARNING  | aiogram.dispatcher — Sleep for 5.027040 seconds and try again... (tryings = 8, bot id = 8974235722)
+2026-05-17 23:48:14 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:14 | WARNING  | aiogram.dispatcher — Sleep for 2.188968 seconds and try again... (tryings = 3, bot id = 8974235722)
+2026-05-17 23:48:20 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:20 | WARNING  | aiogram.dispatcher — Sleep for 4.840469 seconds and try again... (tryings = 9, bot id = 8974235722)
+2026-05-17 23:48:25 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:25 | WARNING  | aiogram.dispatcher — Sleep for 2.853394 seconds and try again... (tryings = 4, bot id = 8974235722)
+2026-05-17 23:48:28 | ERROR    | aiogram.dispatcher — Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-17 23:48:28 | WARNING  | aiogram.dispatcher — Sleep for 5.044662 seconds and try again... (tryings = 10, bot id = 8974235722)
+2026-05-17 23:48:29 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-17 23:48:29 | INFO     | __main__ — Bot to'xtatildi.
+2026-05-17 23:49:24 | INFO     | __main__ — =======================================================
+2026-05-17 23:49:24 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:49:24 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:49:24 | INFO     | __main__ — =======================================================
+2026-05-17 23:49:24 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:49:24 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:49:49 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/daa77dd3.mp4 (6.2 MB)
+2026-05-17 23:49:53 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/daa77dd3.mp4
+2026-05-17 23:49:54 | ERROR    | aiogram.event — Cause exception while process update id=793733950 by bot id=8974235722
+ModuleNotFoundError: No module named 'pyaudioop'
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/utils.py", line 14, in <module>
+    import audioop
+ModuleNotFoundError: No module named 'audioop'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/handlers.py", line 299, in callback_find_music
+    music_info = await find_music_in_video(url)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/downloader.py", line 168, in find_music_in_video
+    from shazamio import Shazam
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/shazamio/__init__.py", line 2, in <module>
+    from .api import Shazam
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/shazamio/api.py", line 8, in <module>
+    from pydub import AudioSegment
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/__init__.py", line 1, in <module>
+    from .audio_segment import AudioSegment
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/audio_segment.py", line 11, in <module>
+    from .utils import mediainfo_json, fsdecode
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/pydub/utils.py", line 16, in <module>
+    import pyaudioop as audioop
+ModuleNotFoundError: No module named 'pyaudioop'
+2026-05-17 23:52:22 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/90615570.mp4 (8.0 MB)
+2026-05-17 23:52:25 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/90615570.mp4
+2026-05-17 23:52:42 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/4a85843b.mp3 (3.3 MB)
+2026-05-17 23:52:44 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/4a85843b.mp3
+2026-05-17 23:53:37 | ERROR    | aiogram.event — Cause exception while process update id=793733955 by bot id=8974235722
+ValueError: Unknown format code 'd' for object of type 'float'
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/handlers.py", line 202, in handle_url
+    dur_str = f"{duration//60}:{duration%60:02d}" if duration else ""
+                               ^^^^^^^^^^^^^^^^^
+ValueError: Unknown format code 'd' for object of type 'float'
+2026-05-17 23:54:45 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-17 23:54:46 | INFO     | __main__ — Bot to'xtatildi.
+2026-05-17 23:57:11 | INFO     | __main__ — =======================================================
+2026-05-17 23:57:11 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-17 23:57:11 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-17 23:57:11 | INFO     | __main__ — =======================================================
+2026-05-17 23:57:11 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-17 23:57:11 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-17 23:57:29 | ERROR    | aiogram.event — Cause exception while process update id=793733957 by bot id=8974235722
+ValueError: Unknown format code 'd' for object of type 'float'
+Traceback (most recent call last):
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/crevtive/Downloads/files/handlers.py", line 202, in handle_url
+    dur_str = f"{duration//60}:{duration%60:02d}" if duration else ""
+                               ^^^^^^^^^^^^^^^^^
+ValueError: Unknown format code 'd' for object of type 'float'
+2026-05-18 00:03:00 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-18 00:03:00 | INFO     | __main__ — Bot to'xtatildi.
+2026-05-18 00:03:03 | INFO     | __main__ — =======================================================
+2026-05-18 00:03:03 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-18 00:03:03 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-18 00:03:03 | INFO     | __main__ — =======================================================
+2026-05-18 00:03:04 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-18 00:03:04 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-18 00:03:26 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/d66ddee1.mp4 (2.8 MB)
+2026-05-18 00:03:28 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/d66ddee1.mp4
+2026-05-18 00:06:10 | INFO     | __main__ — =======================================================
+2026-05-18 00:06:10 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-18 00:06:10 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-18 00:06:10 | INFO     | __main__ — =======================================================
+2026-05-18 00:06:11 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-18 00:06:11 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-18 00:06:33 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/5208f88d.mp4 (2.8 MB)
+2026-05-18 00:06:35 | INFO     | downloader — O'chirildi: /tmp/tg_downloader/5208f88d.mp4
+2026-05-18 00:09:47 | INFO     | __main__ — =======================================================
+2026-05-18 00:09:47 | INFO     | __main__ — 🤖 All-in-One Downloader Bot ishga tushmoqda...
+2026-05-18 00:09:47 | INFO     | __main__ — 📢 Log kanali: -1003980452505
+2026-05-18 00:09:47 | INFO     | __main__ — =======================================================
+2026-05-18 00:09:48 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
+2026-05-18 00:09:48 | INFO     | __main__ — 🚀 Polling boshlandi!
+2026-05-18 00:10:12 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/9734cda8.mp3 (0.9 MB)
