@@ -520,3 +520,5 @@ ValueError: Unknown format code 'd' for object of type 'float'
 2026-05-18 00:09:48 | INFO     | __main__ — ✅ Bot: @claudedownloaderbot (All-in-One Downloader)
 2026-05-18 00:09:48 | INFO     | __main__ — 🚀 Polling boshlandi!
 2026-05-18 00:10:12 | INFO     | downloader — Yuklandi: /tmp/tg_downloader/9734cda8.mp3 (0.9 MB)
+2026-05-18 00:16:43 | WARNING  | aiogram.dispatcher — Received SIGINT signal
+2026-05-18 00:16:43 | INFO     | __main__ — Bot to'xtatildi.
