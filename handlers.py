@@ -73,9 +73,8 @@ async def log_to_channel(bot, user: object, url: str, platform: str) -> None:
             f"━━━━━━━━━━━━━━━━━━\n"
             f"👤 Foydalanuvchi: <a href='tg://user?id={user.id}'>{user.full_name}</a>\n"
             f"🆔 ID: <code>{user.id}</code>\n"
-            f"🔗 Username: @{user.username or 'yo\'q'}\n"
+            f"🔗 Username: @{user.username or \"yo'q\"}\n"
             f"📡 Platforma: {PLATFORM_ICONS.get(platform, platform)}\n"
-            f"🔗 Link: {url}\n"
             f"🕐 Vaqt: {now}"
         )
         await bot.send_message(
@@ -91,6 +90,7 @@ async def log_to_channel(bot, user: object, url: str, platform: str) -> None:
 # ──────────────────────────────────────────────
 # /start
 # ──────────────────────────────────────────────
+
 
 @router.message(CommandStart())
 async def cmd_start(message: Message) -> None:
